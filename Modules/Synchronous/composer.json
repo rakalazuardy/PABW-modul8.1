@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/synchronous",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Synchronous\\": "app/",
+            "Modules\\Synchronous\\Database\\Factories\\": "database/factories/",
+            "Modules\\Synchronous\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Synchronous\\Tests\\": "tests/"
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "name": "Asynchronous",
+    "alias": "asynchronous",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Asynchronous\\Providers\\AsynchronousServiceProvider"
+    ],
+    "files": []
+}

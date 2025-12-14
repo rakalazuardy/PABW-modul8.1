@@ -1,0 +1,11 @@
+{
+    "name": "Synchronous",
+    "alias": "synchronous",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Synchronous\\Providers\\SynchronousServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/asynchronous",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Asynchronous\\": "app/",
+            "Modules\\Asynchronous\\Database\\Factories\\": "database/factories/",
+            "Modules\\Asynchronous\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Asynchronous\\Tests\\": "tests/"
+        }
+    }
+}
